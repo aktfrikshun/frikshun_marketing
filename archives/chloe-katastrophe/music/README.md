@@ -33,10 +33,10 @@ All four have preserved source files in the private vault. The current public ca
 
 | Track | Release status | Authorized internal package |
 |---|---|---|
-| Anxiety (featuring Allen Taylor) | Released 2026-08-22, 5:11 duet | [Master, video, artwork, earlier solo variant and lyric input](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/anxiety) |
-| Born Again Version | Released; exact date unverified, Daughter of Echoes track 8 | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/born-again-version) |
-| Isle of View | Released 2026-08-24, remastered recording | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/isle-of-view) |
-| Santa, I've Been Me | Released 2026-12-05 | [Master, lyric video, cinematic edition, subtitles and lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/santa-ive-been-me) |
+| [Anxiety (featuring Allen Taylor)](RELEASE_ANXIETY_DUET.md) | Released 2026-08-22, 5:11 duet | [Master, video, artwork, earlier solo variant and lyric input](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/anxiety) |
+| [Born Again Version](TRACK_08_BORN_AGAIN_VERSION.md) | Released; exact date unverified, Daughter of Echoes track 8 | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/born-again-version) |
+| [Isle of View](RELEASE_ISLE_OF_VIEW.md) | Released 2026-08-24, remastered recording | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/isle-of-view) |
+| [Santa, I've Been Me](RELEASE_SANTA_IVE_BEEN_ME.md) | Released 2026-12-05 | [Master, lyric video, cinematic edition, subtitles and lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/santa-ive-been-me) |
 
 ## Retrieval and maintenance
 
