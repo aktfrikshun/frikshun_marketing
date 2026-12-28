@@ -15,3 +15,12 @@ This section tracks public Chloe Katastrophe releases after they leave draft/can
 
 - [Music motion asset workflow](../workflows/music-motion-assets/README.md) — Spotify Canvas, vertical teaser, and square animation generation for new and previously released tracks.
 - [YouTube cover editions](youtube-cover-editions/README.md) — full-song 16:9 editions with cover-matched end credits for the complete released catalog.
+
+## Additional documented releases
+
+- [Anxiety (featuring Allen Taylor)](../music/RELEASE_ANXIETY_DUET.md)
+- [Born Again Version](../music/TRACK_08_BORN_AGAIN_VERSION.md)
+- [Isle of View](../music/RELEASE_ISLE_OF_VIEW.md)
+- [Santa, I've Been Me](../music/RELEASE_SANTA_IVE_BEEN_ME.md)
+
+See the [music artifact index](../music/README.md) for the full public release index and authenticated internal production-vault retrieval. These records document existing releases; no newly archived private video or recording is promoted by this index.
