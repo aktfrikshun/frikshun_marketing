@@ -29,13 +29,14 @@ Use this index for released works and existing public artifact links. The public
 
 ## Later confirmed releases
 
-All four have preserved source files in the private vault. The current public catalog is the source for release status. In the vault distinguish approved lyric versions, songwriting drafts and video subtitles from verified recording lyrics.
+All five have preserved source files in the private vault. The current public catalog is the source for release status. In the vault distinguish approved lyric versions, songwriting drafts and video subtitles from verified recording lyrics.
 
 | Track | Release status | Authorized internal package |
 |---|---|---|
 | [Anxiety (featuring Allen Taylor)](RELEASE_ANXIETY_DUET.md) | Released 2026-08-22, 5:11 duet | [Master, video, artwork, earlier solo variant and lyric input](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/anxiety) |
 | [Born Again Version](TRACK_08_BORN_AGAIN_VERSION.md) | Released; exact date unverified, Daughter of Echoes track 8 | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/born-again-version) |
 | [Isle of View](RELEASE_ISLE_OF_VIEW.md) | Released 2026-08-24, remastered recording | [Master, video, artwork, retrieved lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/isle-of-view) |
+| [Enough](RELEASE_ENOUGH.md) | Released; [YouTube premiere](https://www.youtube.com/watch?v=qxSY0CjHUmM) 2026-09-20 | [Master, video, artwork and official written lyrics](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/enough) |
 | [Santa, I've Been Me](RELEASE_SANTA_IVE_BEEN_ME.md) | Released 2026-12-05 | [Master, lyric video, cinematic edition, subtitles and lyric draft](https://github.com/aktfrikshun/chloe-katastrophe/tree/main/music/santa-ive-been-me) |
 
 ## Retrieval and maintenance
